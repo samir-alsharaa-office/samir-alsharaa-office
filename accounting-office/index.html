@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتب سمير الشرع للاستشارات المحاسبيه و الضريبيه</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7F3; --surface:#FFFFFF; --ink:#12302C; --muted:#52645F; --line:#D9E0DA;
+  --brand:#12302C; --on-brand:#F6F7F3; --accent:#B8892B; --accent-ink:#12302C; --soft:#E6EDE8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+.loc{max-width:640px}
+.info{list-style:none;margin:0;padding:0}
+.info li{padding:12px 0;border-bottom:1px solid var(--line)}
+.info b{display:block}
+.info span{color:var(--muted);font-size:15px}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0D1B19; --surface:#142724; --ink:#E9EEE9; --muted:#9FB1AB; --line:#27403B;
+    --brand:#0A1514; --on-brand:#E9EEE9; --accent:#D3A646; --accent-ink:#0D1B19; --soft:#183029;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0D1B19; --surface:#142724; --ink:#E9EEE9; --muted:#9FB1AB; --line:#27403B;
+  --brand:#0A1514; --on-brand:#E9EEE9; --accent:#D3A646; --accent-ink:#0D1B19; --soft:#183029;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo","Segoe UI",Tahoma,sans-serif;line-height:1.8;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:20px;text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;padding:10px 22px;border-radius:8px;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+
+.hero{background:linear-gradient(270deg,rgba(10,26,24,.95) 38%,rgba(10,26,24,.55) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 600' preserveAspectRatio='xMidYMid slice'%3E%3Crect width='1200' height='600' fill='%2312302C'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.07'%3E%3Cpath d='M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600M800 0V600M900 0V600M1000 0V600M1100 0V600'/%3E%3C/g%3E%3Cg fill='%23B8892B' fill-opacity='.4'%3E%3Crect x='60' y='440' width='70' height='120'/%3E%3Crect x='160' y='380' width='70' height='180'/%3E%3Crect x='260' y='410' width='70' height='150'/%3E%3Crect x='360' y='300' width='70' height='260'/%3E%3Crect x='460' y='240' width='70' height='320'/%3E%3Crect x='560' y='150' width='70' height='410'/%3E%3C/g%3E%3Cpolyline points='95,400 195,340 295,370 395,260 495,200 595,110 700,60' fill='none' stroke='%23E3B656' stroke-width='5' stroke-linejoin='round'/%3E%3Cg fill='%23E3B656'%3E%3Ccircle cx='95' cy='400' r='9'/%3E%3Ccircle cx='195' cy='340' r='9'/%3E%3Ccircle cx='295' cy='370' r='9'/%3E%3Ccircle cx='395' cy='260' r='9'/%3E%3Ccircle cx='495' cy='200' r='9'/%3E%3Ccircle cx='595' cy='110' r='9'/%3E%3Ccircle cx='700' cy='60' r='9'/%3E%3C/g%3E%3Cg fill='none' stroke='%23E3B656' stroke-opacity='.35' stroke-width='3'%3E%3Ccircle cx='900' cy='480' r='70'/%3E%3Ccircle cx='900' cy='465' r='70'/%3E%3Ccircle cx='900' cy='450' r='70'/%3E%3Ccircle cx='1010' cy='520' r='55'/%3E%3Ccircle cx='1010' cy='507' r='55'/%3E%3C/g%3E%3C/svg%3E") center/cover no-repeat,#12302C;color:#F6F7F3;padding:72px 0 80px;min-height:480px;display:flex;align-items:center}
+.hero .wrap{display:block;width:100%}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.3;margin:0 0 16px;font-weight:800}
+.hero p{margin:0 0 28px;opacity:.85;max-width:46ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+
+.ledger{background:var(--surface);color:var(--ink);border-radius:6px;padding:20px 22px;box-shadow:0 0 0 1px var(--line);font-size:15px}
+.ledger h2{margin:0 0 10px;font-size:15px;color:var(--muted);font-weight:600}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line)}
+.row b{font-variant-numeric:tabular-nums}
+.row.total{border-bottom:0;border-top:2px solid var(--ink);margin-top:6px;padding-top:10px;font-weight:800}
+.ok{display:inline-block;margin-top:12px;background:var(--soft);color:var(--ink);padding:2px 12px;border-radius:99px;font-size:13px;font-weight:600}
+
+section{padding:64px 0}
+section h2.t{font-size:clamp(26px,3.6vw,36px);margin:0 0 8px;line-height:1.4}
+.sub{color:var(--muted);margin:0 0 32px;max-width:60ch}
+
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-block:1px solid var(--line)}
+.trust div{padding:22px 16px;text-align:center;border-inline-start:1px solid var(--line)}
+.trust div:first-child{border-inline-start:0}
+.trust strong{display:block;font-size:28px;line-height:1.3}
+.trust span{color:var(--muted);font-size:14px}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);background:var(--surface)}
+.services div{padding:24px;border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line)}
+.services h3{margin:0 0 6px;font-size:19px}
+.services p{margin:0;color:var(--muted);font-size:15px}
+
+.why{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.why ul{list-style:none;margin:0;padding:0}
+.why li{padding:14px 0;border-bottom:1px solid var(--line)}
+.why li b{display:block}
+.why li span{color:var(--muted);font-size:15px}
+
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-top:3px solid var(--accent);padding-top:14px}
+.steps li::before{content:counter(s);font-weight:800;font-size:22px;color:var(--accent)}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+blockquote{margin:0;padding:6px 20px 6px 0;border-inline-start:4px solid var(--accent);padding-inline-start:20px;padding-inline-end:0}
+blockquote footer{color:var(--muted);font-size:14px;margin-top:6px}
+
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--muted)}
+
+.cta{background:var(--brand);color:var(--on-brand)}
+.cta .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cta .links{display:grid;gap:12px}.cta .links .btn{text-align:center;font-size:18px;padding:14px 22px}.cta .links small{display:block;font-weight:400;opacity:.8;font-size:14px}
+.cta input,.cta select{font:inherit;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
+.cta .sub{color:inherit;opacity:.8}
+
+footer.site{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+.float{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#25D366;color:#07351b;font-weight:800;padding:12px 18px;border-radius:99px;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+
+@media (max-width:820px){
+  nav{display:none}
+  .hero .wrap,.why,.cta .wrap{grid-template-columns:1fr}
+  .trust,.steps{grid-template-columns:repeat(2,1fr)}
+  .trust div:nth-child(3){border-inline-start:0}
+  .trust div:nth-child(n+3){border-top:1px solid var(--line)}
+  .services,.quotes{grid-template-columns:1fr}
+  .hero{padding:44px 0 52px}
+  section{padding:48px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header .bar{height:auto;min-height:72px;padding-block:8px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-size:18px;line-height:1.4;flex:1;min-width:0}
+.logo img{width:44px;height:44px;flex:none}
+nav{white-space:nowrap;gap:18px;flex:none}
+.btn{white-space:nowrap}
+@media (max-width:1000px){nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <img src="Tax Audit Accounting Office.png" style="font-size: small; width: 50px; height:50px;border-radius:50px">
+    <a class="logo" href="#top">مكتب سمير الشرع للاستشارات المحاسبيه والضريبيه</a>
+    <nav aria-label="التنقل الرئيسي">
+     <a href="#top">الرئيسية</a> <a href="#services">الخدمات</a><a href="#why">لماذا نحن</a><a href="#process">آلية العمل</a><a href="#faq">أسئلة شائعة</a><a href="#location">موقعنا</a>
+    </nav>
+    <a class="btn" href="#contact">تواصل معنا</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>نرتّب أرقامك لتتفرغ لنموّ أعمالك</h1>
+      <p>مكتب محاسبة وتدقيق يتولى دفاتر شركتك وإقراراتها الضريبية بدقة والتزام بالمواعيد، مع تقارير واضحة تساعدك على اتخاذ القرار.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">تواصل معنا</a>
+        <a class="btn ghost" href="#services">تعرّف على خدماتنا</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="trust">
+    <div><strong>٢٠+</strong><span>سنة خبرة</span></div>
+    <div><strong>١٥٠+</strong><span>عميل نخدمه</span></div>
+    <div><strong>١٠٠٪</strong><span>التزام بمواعيد الإقرارات</span></div>
+    <div><strong>معتمد</strong><span>محاسبون قانونيون مرخّصون</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="t">خدماتنا</h2>
+    <p class="sub">كل ما تحتاجه شركتك من الناحية المالية، تحت سقف واحد.</p>
+    <div class="services">
+      <div><h3>مسك الدفاتر</h3><p>تسجيل يومي منظم للقيود والفواتير وكشوف الحسابات.</p></div>
+      <div><h3>>الضرائب</h3><p>إعداد الإقرارات وتقديمها في وقتها وتمثيلك أمام الجهات.</p></div>
+      <div><h3>التدقيق</h3><p>مراجعة مستقلة للقوائم المالية تعزز ثقة الشركاء والبنوك.</p></div>
+      <div><h3>التقارير المالية</h3><p>تقارير شهرية بلغة بسيطة عن الربحية والتدفق النقدي.</p></div>
+      <div><h3>تأسيس الشركات</h3><p>من اختيار الشكل القانوني إلى استخراج السجلات والتراخيص.</p></div>
+      <div><h3>الرواتب والاستشارات</h3><p>إدارة كشوف الرواتب وخطط مالية تناسب مرحلة نموك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background:var(--soft)">
+  <div class="wrap why">
+    <div>
+      <h2 class="t">لماذا يختارنا أصحاب الأعمال</h2>
+      <p class="sub">لأن المحاسبة الجيدة تُبنى على الثقة قبل الأرقام.</p>
+      <a class="btn" href="#contact">تحدّث مع محاسب</a>
+    </div>
+    <ul>
+      <li><b>دقة قابلة للمراجعة</b><span>كل قيد موثّق ومراجَع قبل تسليمه.</span></li>
+      <li><b>سرية تامة</b><span>بياناتك المالية محفوظة ولا تُشارك مع أي طرف.</span></li>
+      <li><b>التزام بالمواعيد</b><span>نذكّرك بالمواعيد النظامية ونسلّم قبل انتهائها.</span></li>
+      <li><b>رد سريع</b><span>محاسب مخصص لحسابك يرد على استفساراتك خلال يوم عمل.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2 class="t">كيف نبدأ العمل معك</h2>
+    <p class="sub">أربع خطوات واضحة، دون تعقيد.</p>
+    <ol class="steps">
+      <li><b>تواصل معنا</b><span>اتصال أو رسالة واتساب لتحديد موعد.</span></li>
+      <li><b>ندرس احتياجك</b><span>نراجع نشاطك ووضعك المالي الحالي.</span></li>
+      <li><b>عرض سعر ثابت</b><span>تكلفة شهرية واضحة بلا مفاجآت.</span></li>
+      <li><b>نبدأ التنفيذ</b><span>نستلم مستنداتك ونرسل أول تقرير.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap">
+    <h2 class="t">ماذا يقول عملاؤنا</h2>
+    <p class="sub">آراء تجريبية تُستبدل بآراء عملائكم الحقيقيين.</p>
+    <div class="quotes">
+      <blockquote>أصبحت أعرف وضع شركتي المالي كل شهر بدل أن أنتظر نهاية السنة.<footer>أحمد، صاحب مطعم</footer></blockquote>
+      <blockquote>أنجزوا تأسيس الشركة والإقرار الضريبي الأول دون أي تأخير.<footer>سارة، مؤسسة متجر إلكتروني</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="t">أسئلة شائعة</h2>
+    <p class="sub">إجابات سريعة قبل أن تتصل بنا.</p>
+    <details><summary>كم تبلغ تكلفة الخدمة الشهرية؟</summary><p>تعتمد على حجم النشاط وعدد القيود. نقدّم عرضاً ثابتاً بعد التواصل معنا ودراسة احتياجك.</p></details>
+    <details><summary>هل أحتاج لحضور المكتب شخصياً؟</summary><p>لا، يمكن إرسال المستندات إلكترونياً والتواصل عن بُعد.</p></details>
+    <details><summary>ما المستندات المطلوبة للإقرار الضريبي؟</summary><p>الفواتير وكشوف الحسابات البنكية وسجلات الرواتب. نرسل لك قائمة كاملة عند البدء.</p></details>
+    <details><summary>هل تخدمون الشركات الناشئة؟</summary><p>نعم، لدينا باقات مناسبة للمشاريع الصغيرة وتأسيس الشركات الجديدة.</p></details>
+  </div>
+</section>
+<div id="location">
+<section><div class="wrap loc">
+  <div>
+    <h2 class="t">موقعنا</h2>
+    <p class="sub">يسعدنا استقبالكم في مكتبنا.</p>
+    <ul class="info">
+      <li><b>العنوان</b><span>اربد، الأردن — (دوار القبة)</span></li>
+      <li><b>ساعات العمل</b><span>الأحد – الخميس: ٩ ص – ٥ م</span></li>
+    </ul>
+  </div>
+</div></section>
+</div>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 class="t">تواصل معنا</h2>
+      <p class="sub">اختر الطريقة الأنسب لك للتواصل معنا.</p>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://wa.me/962792075784">واتساب<small dir="ltr">+962 792075784</small></a>
+      <a class="btn ghost" href="tel:+962792075784">اتصال هاتفي<small dir="ltr">+962 792075784</small></a>
+      <a class="btn ghost" href="mailto:Alshareabdullah@yahoo.com">البريد الإلكتروني<small>Alshareabdullah@yahoo.com</small></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© مكتب سمير الشرع للاستشارات المحاسبيه والضريبيه · اربد</span>
+    <span>الأحد – الخميس: ٩ ص – ٥ م · Alshareabdullah@yahoo.com</span>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/96270" aria-label="تواصل عبر واتساب">واتساب</a>
+
+
+</body>
+</html>
